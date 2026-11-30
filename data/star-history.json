@@ -1,10 +1,10 @@
 {
   "repository": "ChaoYue0307/awesome-loop-engineering",
   "source": "GitHub stargazer timestamps followed by repository star-count snapshots",
-  "total_stars": 61,
+  "total_stars": 62,
   "first_starred_at": "2026-06-09T16:18:52Z",
   "latest_starred_at": "2026-07-20T17:14:18Z",
-  "latest_observed_at": "2026-11-26T02:43:36Z",
+  "latest_observed_at": "2026-11-30T02:43:32Z",
   "starred_at": [
     "2026-06-09T16:18:52Z",
     "2026-06-09T16:30:12Z",
@@ -127,6 +127,10 @@
     {
       "observed_at": "2026-11-26T02:43:36Z",
       "stars": 61
+    },
+    {
+      "observed_at": "2026-11-30T02:43:32Z",
+      "stars": 62
     }
   ]
 }
